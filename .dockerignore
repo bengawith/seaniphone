@@ -1,0 +1,18 @@
+# Ignore dependencies, as they are installed inside the container
+node_modules
+
+# Ignore the build output on your local machine
+dist
+
+# Ignore Docker-related files
+Dockerfile
+.dockerignore
+
+# Ignore Git folder
+.git
+
+# Ignore local environment variables
+.env
+
+# Ignore npm log files
+npm-debug.log*
